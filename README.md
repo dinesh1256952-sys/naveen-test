@@ -20,4 +20,9 @@ git checkout main  ---- just to move to main
 git checkout -b **feature-name**   -- to create a new branch
 
 
+to merge 
+
+git merge **branch-name**
+
+
 
